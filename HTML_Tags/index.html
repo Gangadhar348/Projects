@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprehensive HTML Reference Guide</title>
+    <!-- CSS is embedded here as per single-file requirement -->
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        nav {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        nav a {
+            text-decoration: none;
+            color: #2980b9;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #34495e;
+            text-decoration: underline;
+        }
+        section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h3 {
+            color: #34495e;
+            margin-top: 25px;
+        }
+        .code-block {
+            background-color: #272822;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+        }
+        .demo-area {
+            border: 1px dashed #bdc3c7;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 5px;
+            background-color: #fdfdfd;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #ecf0f1;
+        }
+        form {
+            display: grid;
+            gap: 10px;
+            max-width: 400px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, textarea, button {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #2980b9;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+        }
+        button:hover {
+            background-color: #34495e;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        /* Styling for visual demonstration elements */
+        .highlight { background-color: yellow; }
+        .strikethrough { text-decoration: line-through; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mastering HTML: The Ultimate Interview Guide</h1>
+        <p>A comprehensive overview of HTML elements, structure, and best practices.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#basics">Basics (Headings, Paragraphs)</a></li>
+            <li><a href="#formatting">Text Formatting</a></li>
+            <li><a href="#links">Links (Anchors)</a></li>
+            <li><a href="#lists">Lists</a></li>
+            <li><a href="#tables">Tables</a></li>
+            <li><a href="#media">Media (Images, Video, Audio)</a></li>
+            <li><a href="#forms">Forms</a></li>
+            <li><a href="#semantic">Semantic HTML</a></li>
+            <li><a href="#iframes">Iframes</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- 1. Basics -->
+        <section id="basics">
+            <h2>1. Basic Structure, Headings & Paragraphs</h2>
+            <p>Every HTML document starts with a doctype and basic structure. Headings structure content hierarchically, and paragraphs contain body text.</p>
+            
+            <h3>Headings (<code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>)</h3>
+            <p>Interview Tip: There should generally only be one <code>&lt;h1&gt;</code> per page representing the main topic.</p>
+            <div class="demo-area">
+                <h1>Heading Level 1 (Main Title)</h1>
+                <h2>Heading Level 2 (Section)</h2>
+                <h3>Heading Level 3 (Subsection)</h3>
+                <h4>Heading Level 4</h4>
+                <h5>Heading Level 5</h5>
+                <h6>Heading Level 6</h6>
+            </div>
+            
+            <h3>Paragraphs (<code>&lt;p&gt;</code>)</h3>
+            <p>Used for blocks of text.</p>
+            <div class="demo-area">
+                <p>This is a standard paragraph element. It automatically adds some margin before and after the text.</p>
+                <p>This is a second paragraph demonstrating line breaks.<br>
+                Using the <code>&lt;br&gt;</code> tag forces a new line within the same paragraph.</p>
+                <hr>
+                <p>The <code>&lt;hr&gt;</code> tag above represents a thematic break (horizontal rule).</p>
+            </div>
+        </section>
+
+        <!-- 2. Text Formatting -->
+        <section id="formatting">
+            <h2>2. Text Formatting Elements</h2>
+            <p>HTML provides several tags to describe the meaning or visual appearance of text.</p>
+            <div class="demo-area">
+                <p><strong>Strong text</strong> (Semantic: important, usually bold)</p>
+                <p><b>Bold text</b> (Presentational: draw attention, bold)</p>
+                <p><em>Emphasized text</em> (Semantic: stress emphasis, usually italic)</p>
+                <p><i>Italic text</i> (Presentational: alternate voice/mood, italic)</p>
+                <p><u>Underlined text</u> (Often used to represent unarticulated annotations)</p>
+                <p><mark>Marked/Highlighted text</mark></p>
+                <p><del>Deleted text</del> and <ins>Inserted text</ins> (Used for document revisions)</p>
+                <p><s>Strikethrough</s> (No longer relevant/accurate)</p>
+                <p>Subscript: H<sub>2</sub>O | Superscript: E=mc<sup>2</sup></p>
+                <p>Blockquote: 
+                    <blockquote>
+                        "This is a block quotation indicating that the enclosed text is an extended quotation."
+                    </blockquote>
+                </p>
+                <p>Inline quote: <q>To be or not to be</q></p>
+                <p>Code snippet: <code>console.log('Hello World');</code></p>
+            </div>
+        </section>
+
+        <!-- 3. Links -->
+        <section id="links">
+            <h2>3. Anchor Elements (Links)</h2>
+            <p>The <code>&lt;a&gt;</code> tag creates hyperlinks. Key attributes: <code>href</code> (destination), <code>target</code> (where to open).</p>
+            <div class="demo-area">
+                <ul>
+                    <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer">External Link to MDN (opens in new tab)</a></li>
+                    <li><a href="#basics">Internal Link (jumps to the 'Basics' section above)</a></li>
+                    <li><a href="mailto:someone@example.com?subject=Hello">Email Link</a></li>
+                    <li><a href="tel:+1234567890">Telephone Link</a></li>
+                    <li><a href="downloads/document.pdf" download>Download Link (requires file to exist)</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 4. Lists -->
+        <section id="lists">
+            <h2>4. Lists</h2>
+            <p>HTML supports unordered (bulleted), ordered (numbered), and description lists.</p>
+            <div class="demo-area">
+                <h3>Unordered List (<code>&lt;ul&gt;</code>)</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+
+                <h3>Ordered List (<code>&lt;ol&gt;</code>)</h3>
+                <ol type="I"> <!-- Can use type "1", "A", "a", "I", "i" -->
+                    <li>First Step</li>
+                    <li>Second Step</li>
+                    <li>Third Step</li>
+                </ol>
+
+                <h3>Description List (<code>&lt;dl&gt;</code>)</h3>
+                <dl>
+                    <dt>HTML</dt>
+                    <dd>HyperText Markup Language</dd>
+                    <dt>API</dt>
+                    <dd>Application Programming Interface</dd>
+                </dl>
+            </div>
+        </section>
+
+        <!-- 5. Tables -->
+        <section id="tables">
+            <h2>5. Tables</h2>
+            <p>Used strictly for tabular data, not for page layout.</p>
+            <div class="demo-area">
+                <table>
+                    <caption>Employee Data</caption>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Role</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>Jane Doe</td>
+                            <td>Developer</td>
+                        </tr>
+                        <tr>
+                            <td>002</td>
+                            <td>John Smith</td>
+                            <td>Designer</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Total Employees: 2</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- 6. Media -->
+        <section id="media">
+            <h2>6. Media (Images, Video, Audio)</h2>
+            <p>Embed external media resources.</p>
+            <div class="demo-area">
+                <h3>Images (<code>&lt;img&gt;</code>)</h3>
+                <p>Self-closing tag. <strong>Crucial Interview Tip:</strong> Always include the <code>alt</code> attribute for accessibility and SEO.</p>
+                <!-- Using a placeholder image for demonstration -->
+                <img src="https://via.placeholder.com/300x150" alt="A grey placeholder image" width="300" height="150" loading="lazy">
+                
+                <h3>Video (<code>&lt;video&gt;</code>)</h3>
+                <p>HTML5 element for video playback.</p>
+                <video width="320" height="240" controls muted poster="https://via.placeholder.com/320x240?text=Video+Poster">
+                    <!-- Dummy sources -->
+                    <source src="movie.mp4" type="video/mp4">
+                    <source src="movie.ogg" type="video/ogg">
+                    Your browser does not support the video tag.
+                </video>
+
+                <h3>Audio (<code>&lt;audio&gt;</code>)</h3>
+                <p>HTML5 element for sound playback.</p>
+                <audio controls>
+                    <!-- Dummy sources -->
+                    <source src="audio.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </section>
+
+        <!-- 7. Forms -->
+        <section id="forms">
+            <h2>7. Forms and Input Elements</h2>
+            <p>Crucial for user interaction and data submission.</p>
+            <div class="demo-area">
+                <form action="/submit-endpoint" method="POST">
+                    
+                    <label for="username">Text Input:</label>
+                    <input type="text" id="username" name="username" placeholder="Enter username" required minlength="3">
+
+                    <label for="password">Password Input:</label>
+                    <input type="password" id="password" name="password" required>
+
+                    <label for="email">Email Input (HTML5 validation):</label>
+                    <input type="email" id="email" name="email">
+
+                    <fieldset>
+                        <legend>Radio Buttons (Choose One)</legend>
+                        <input type="radio" id="html" name="fav_language" value="HTML">
+                        <label for="html">HTML</label><br>
+                        <input type="radio" id="css" name="fav_language" value="CSS">
+                        <label for="css">CSS</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Checkboxes (Choose Multiple)</legend>
+                        <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+                        <label for="vehicle1"> I have a bike</label><br>
+                        <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+                        <label for="vehicle2"> I have a car</label>
+                    </fieldset>
+
+                    <label for="cars">Car Select:</label>
+                    <select id="cars" name="cars">
+                        <option value="volvo">Volvo</option>
+                        <option value="saab">Saab</option>
+                        <option value="saab">Ford</option>
+                        <option value="fiat">Fiat</option>
+                    </select>
+
+                    <label for="message">Textarea:</label>
+                    <textarea id="message" name="message" rows="4" cols="30" placeholder="Your message here..."></textarea>
+
+                    <button type="submit">Submit Form</button>
+                    <!-- Alternatively: <input type="submit" value="Submit"> -->
+                </form>
+            </div>
+        </section>
+
+        <!-- 8. Semantic HTML -->
+        <section id="semantic">
+            <h2>8. Semantic HTML5 Elements</h2>
+            <p><strong>Interview Focus:</strong> Instead of using <code>&lt;div&gt;</code> and <code>&lt;span&gt;</code> for everything, semantic tags give meaning to the web page structure for browsers, screen readers, and SEO.</p>
+            <div class="demo-area">
+                <ul>
+                    <li><code>&lt;header&gt;</code>: Introductory content or navigational links.</li>
+                    <li><code>&lt;nav&gt;</code>: A section of navigation links.</li>
+                    <li><code>&lt;main&gt;</code>: The dominant content of the <code>&lt;body&gt;</code>.</li>
+                    <li><code>&lt;article&gt;</code>: Independent, self-contained content (e.g., a blog post).</li>
+                    <li><code>&lt;section&gt;</code>: A thematic grouping of content, typically with a heading.</li>
+                    <li><code>&lt;aside&gt;</code>: Content tangentially related to the main content (e.g., a sidebar).</li>
+                    <li><code>&lt;footer&gt;</code>: Footer for its nearest sectioning content or sectioning root.</li>
+                    <li><code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code>: Self-contained content, like an illustration or image, with an optional caption.</li>
+                    <li><code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code>: Creates a native accordion/disclosure widget.</li>
+                </ul>
+                <details>
+                    <summary>Click here to expand this details element</summary>
+                    <p>This is hidden content that becomes visible when the summary is clicked. Great for FAQs!</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- 9. Iframes -->
+        <section id="iframes">
+            <h2>9. Iframes (Inline Frames)</h2>
+            <p>Used to embed another HTML document within the current one (e.g., Google Maps, YouTube videos).</p>
+            <div class="demo-area">
+                <p><strong>Interview Tip:</strong> Understand security implications (Clickjacking) and use the <code>sandbox</code> attribute if embedding untrusted content.</p>
+                <!-- Example embedding a Wikipedia page (might be blocked by wiki's X-Frame-Options in some browsers, but serves as a syntax example) -->
+                <iframe src="https://developer.mozilla.org/en-US/" width="100%" height="300" title="Example Website" style="border: 1px solid #ccc;">
+                    <p>Your browser does not support iframes.</p>
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 HTML Interview Prep Guide. Built for structure and semantic correctness.</p>
+    </footer>
+
+</body>
+</html>
